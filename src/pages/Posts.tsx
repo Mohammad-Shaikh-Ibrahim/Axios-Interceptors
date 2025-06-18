@@ -28,7 +28,7 @@ const Posts: React.FC<PostsProps> = ({ onLogout }) => {
   return (
     <Container sx={{ mt: 6 }}>
       <Box display="flex" justifyContent="space-between" alignItems="center" mb={4}>
-        <Typography variant="h4" fontWeight="bold">
+        <Typography variant="h4" fontWeight="700">
           Posts
         </Typography>
         <Button
